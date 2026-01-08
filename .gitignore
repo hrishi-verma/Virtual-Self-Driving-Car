@@ -1,0 +1,38 @@
+# Virtual environment
+venv/
+env/
+.env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# # Simulator app (large binary)
+# *.app/
+# term1_sim.app/
+# term2_sim.app/
+# beta_simulator*.app/
+
+# TensorFlow/Keras checkpoints
+*.h5
+!model.h5
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
